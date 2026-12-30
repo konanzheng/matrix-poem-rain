@@ -1,0 +1,16 @@
+[package]
+name = "matrix-poem-rain"
+version = "0.1.0"
+edition = "2021"
+description = "Matrix-style green digital rain screensaver with falling Chinese poetry for Omarchy (Wayland)"
+license = "MIT"
+
+[dependencies]
+winit = "0.30"
+softbuffer = "0.4"
+ab_glyph = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
